@@ -1,4 +1,4 @@
-# Flask-App
+# (OLD) Flask-App
 My personal template for creating for flask web application monorepos. Includes backend and frontend frameworks.
 
 **OPERATING SYSTEMS:** Much of these instructions were done in windows. That said, please let me know if there's any discrepancies setting up for another operating system.
